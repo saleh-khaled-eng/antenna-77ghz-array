@@ -1,0 +1,5 @@
+*.aedtresults/
+*.aedt.lock
+*.asol
+*.auto
+__pycache__/
