@@ -21,7 +21,7 @@ A 1x8 series-fed microstrip patch array, designed and simulated in Ansys HFSS. T
 |---|---|---|
 | Best match | in 76-81 GHz | about -20.7 dB at 77.2 GHz |
 | Bandwidth (S11 below -10 dB) | at least 4 GHz | **not met**: narrow, matched only around 77.2 GHz |
-| Peak gain | at least 12 dBi | 13.27 dB (total gain plot at 78.5 GHz) |
+| Peak gain | at least 12 dBi | 12.08 dB (total gain at 78.5 GHz) |
 | Pattern | directional | directional |
 
 ![S11](docs/s11.png)
